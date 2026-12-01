@@ -1,7 +1,7 @@
 {
 	"signed": {
 		"_type": "snapshot",
-		"expires": "2027-01-30T02:52:25Z",
+		"expires": "2027-03-01T12:38:51Z",
 		"meta": {
 			"root.json": {
 				"hashes": {
@@ -16,13 +16,13 @@
 				"length": 754053
 			}
 		},
-		"version": 69
+		"version": 70
 	},
 	"signatures": [
 		{
 			"keyid": "b86e8929c33606b98ac5ea14f61943b131955661bb032be0228406bb9d067be8",
 			"method": "ed25519",
-			"sig": "dd0a998752593985f7b332a817d2590041e9bddd3b400b3e8f4c16f833810814757be44317b1a6945544cc111e6a0e166fe29d7aac2b079b5927a1301d962506"
+			"sig": "74fa7120256ed3bc2417fe6e70760c6338640158ec206b49150f05f22e35375f6cfe27b8d8e43911fe5a68bc2e33afdbc0c03e00d10ad39e508add8e62715b04"
 		}
 	]
 }
